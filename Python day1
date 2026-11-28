@@ -1,0 +1,82 @@
+###Variables, data types, input/output, operators
+name,age= "sharulatha",22
+print(name)
+print(age)
+print("-----------")
+print(type(2))
+print(type(3.4))
+print(type("Type"))
+print(type(False))
+print("-----------")
+x,y="22",22
+print(int(x)+3)
+print("My age is:",str(y))
+print(float(y))
+print("-----------")
+print(f"My name is {name} and I am {age} years old")
+print("-----------")
+a=int(input("Enter the days:"))
+print(f"There are {a} days in7 a week")
+print("-----------")
+print(10+5)
+print(10-5)
+print(10*5)
+print(10/5)
+print(10//5)
+print(10%5)
+print(10**2)
+print("-----------")
+print(3>2)
+print(3==3)
+print(2==3)
+print(2!=2)
+print(3!=2)
+print(5<=2)
+print("-----------")
+print(age>20)
+print(age>20 and age<24)
+print(age<20)
+print(age<2 or age>12)
+print(age<2 and age>12)
+print("-----------")
+x=10
+x+=3
+x-=2
+x*=10
+print(x)
+print("-----------")
+#1
+name="Sharulatha"
+age=22
+country="India"
+print(f"My name is {name} and I am {age} years old. My country is {country}")
+print("-----------")
+#2 Mathematical operations
+a,b=3,6
+print(a+b)
+print(a-b)
+print(a*b)
+print(b/a)
+print(b//a)
+print(a**b)
+print("-----------")
+#3 Find area of the circle
+import math
+r=int(input("Enter the radius:"))
+area=math.pi*r*r
+print("Area of the Circle is:",area)
+print("-----------")
+#4 Check odd or even
+#If n is even it becomes true
+n=int(input("Enter n:"))
+print(n%2==0)
+print("-----------")
+#5
+#Celcius to Fahrenheit  Fahrenheit to Celcius
+C=int(input("Enter Celcius:"))
+F=(C*(9/5))+32
+print("Fahrenheit:",F)
+#Fahrenheit to Celcius
+F=int(input("Enter Fahrenheit:"))
+C=(5/9)*(F-32)
+print("Celcius:",C)
