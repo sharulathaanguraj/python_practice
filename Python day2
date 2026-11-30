@@ -1,0 +1,134 @@
+# if-elif-else
+age=int(input("Enter Age:"))
+if age>=18:
+    print("Major")
+else:
+    print("Minor")
+print("----------")
+
+for mark in range(7):
+    mark=int(input("\nEnter the mark:"))
+    if mark>=91 and mark<=100:
+        print("S Grade, Classification: Outstanding")
+    elif mark>=86 and mark<=90:
+        print("A+ Grade, Classification: Excellent")
+    elif mark>=75 and mark<=85:
+        print("A Grade, Classification: Very Good")
+    elif mark>=66 and mark<=74:
+        print("B Grade, Classification: Good")
+    elif mark>=60 and mark<=65:
+        print("C Grade, Classification: Satisfactory")
+    elif mark>=50 and mark<=59:
+        print("D Grade, Classification: Pass")
+    else:
+        print("F Grade, Classification: Fail")
+print("----------")
+
+# Perform calculation using if-elif-else
+print("\nPerform calculation using if-elif-else")
+n1=float(input("Enter the first number: "))
+n2=float(input("Enter the second number: "))
+op=input("Enter an operator (+, -, *, /): ")
+if op=='+':
+    print("Result:",n1+n2)
+elif op=='-':
+    print("Result:",n1-n2)
+elif op=='*':
+    print("Result:",n1*n2)
+elif op=='/':
+    # Check for division by zero
+    if n2!=0:
+        print("Result:",n1/n2)
+    else:
+        print("Division is not applicable")
+else:
+    print("Invalid operator.")
+print("\n----------")    
+
+# For loop
+print("\nValues:")
+for i in range(7):
+    print(i)
+print("----------")
+
+print("\nCharacters:")
+for cha in "Python":
+    print(cha)
+print("----------")
+
+fruits=["apple", "banana", "mango"]
+print("\nFruits:")
+for f in fruits:
+    print(f)
+print("----------")
+
+sum=0
+for i in range(9,17):
+    sum += i
+print("\nSum:",sum)
+print("----------")
+
+print("\nPerform calculation using for loop")
+for i in range(4):
+    print("calculation",i+1)
+    n1=float(input("Enter first number:"))
+    n2=float(input("Enter second number:"))
+    op=input("Enter operator (+,-,*,/):")
+    if op=="+":
+        print("Result:",n1+n2)
+    elif op=="-":
+        print("Resutl:",n1-n2)
+    elif op=="*":
+        print("Resutl:",n1*n2)
+    elif op=="/":
+        # Check for division by zero
+        if n2!=0:
+            print("Resutl:",n1/n2)
+        else:
+            print("Division is not applicable")
+    else:
+        print("Invalid Operator")
+print("----------")
+
+# While loop
+password = ""
+while password != "python123":
+    password = input("Enter password: ")
+print("\nWelcome")
+print("----------")
+
+count=1
+print("\nCount:")
+while count<=5:
+    print(count)
+    count=count+1
+print("----------")
+
+print("\nPerform calculation using while loop")
+choice = " "
+while choice != "5":
+    print("---Choices---")
+    print("1.Add"," 2.Subtract"," 3.Multiply"," 4.Divide"," 5.Exit")
+    choice=input("Enter your choice (1-5): ")
+    if choice=="5":
+        print("Sorry loop stops!")
+    elif choice in ["1", "2", "3", "4"]:
+        n1=float(input("Enter first number: "))
+        n2=float(input("Enter second number: "))
+        if choice=="1":
+            print("Result:",n1+n2)
+        elif choice=="2":
+            print("Result:",n1-n2)
+        elif choice=="3":
+            print("Result:",n1*n2)
+        else:
+            # Check for division by zero
+            if n2!=0:
+                print("Result:",n1/n2)
+            else:
+                print("Division is not aplicable")           
+    else:
+        print("Invalid choice")
+print("----------")
+    
+            
