@@ -1,0 +1,78 @@
+name= "Sharulatha "
+print(name)
+print(len(name))
+
+print("Hi Guys!")
+print(len("Hi Guys!"))
+
+word="Python"
+print(word[0], word[-1], word[3], word[-2])
+
+print(name[0:4])
+print(name[3:7])
+print(name[:3])
+print(name[3:])
+print(name[:])
+print(name[::2])
+print(name[::-1])
+
+print(name.upper())
+print(name.lower())
+print(name.strip())
+print(name.title())
+print(name.replace("Sharulatha", "Shanmugapriya"))
+
+print(name.count("a"))
+print(name.find("h"))
+print(name.startswith("Sh"))
+print(name.endswith("ha"))
+print("lat" in name)
+print(name.startswith("SH"))
+print(name.endswith("hA"))
+
+sentence="May I Help You"
+words=sentence.split()
+print(words)
+print(len(words))
+print("-".join(words))
+
+print("abc".isalpha())
+print("a2c".isalpha())
+print("123".isdigit())
+print("abc123".isalnum())
+print("@12".isdigit())
+print("AB$%123".isalnum())
+
+for ch in "SHARULATHA":
+    print(ch,end=" ",)
+
+print("\n")
+text="Educated"
+count=0
+for ch in text.lower():
+    if ch in "aeiou":
+        count+=1
+print("Vowels:",count)
+
+name="Sharulatha"
+marks=87.456
+print(f"{name} scored {marks:.2f}")
+print(f"{name.upper()} has {len(name)} letters")
+
+s="Sharulatha"
+print(len(s))
+print(s[0])
+print(s[-1])
+print(s[::-1])
+
+str=input("Enter a string:")
+rev=str[::-1]
+if str==rev:
+    print("Palindrome")
+else:
+    print("Not a palindrome")
+
+sentence="All the Best!"
+words=sentence.split()
+print(words)
+print(len(words))
