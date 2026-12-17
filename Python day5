@@ -80,3 +80,21 @@ for n in nums:
         print(n,end=" ")
 print()
     
+# Reverse the list
+nums=[1, 2, 3, 4]
+rev=[]
+for n in nums:
+    rev.insert(0,n)
+print(rev)
+rev=[]
+for i in range(len(nums)-1,-1,-1):
+    rev.append(nums[i])
+print(rev)
+
+# Remove duplicates
+nums=[1,2,2,3,3,3,4,4,4,4,5,5,5,5,5]
+unique=[]
+for n in nums:
+    if n not in unique:
+        unique.append(n)
+print(unique)
